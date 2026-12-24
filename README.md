@@ -12,7 +12,10 @@ A skill for Microsoft 365 Copilot that reviews what Copilot remembers about you 
 - Works through the recommendations one at a time and is instructed to ask before each change.
 - Tells you what it couldn't access or verify.
 
-Copilot can't always list or edit every type of memory. Where it can't, the skill points you to the setting so you can make the change yourself.
+## Limitations
+
+- Copilot can't always list or edit every type of memory, so the assessment may not be complete. Where it can't make a change, the skill points you to the setting so you can do it yourself.
+- Copilot may not be able to confirm that a memory was deleted or changed. Check **Manage saved memories** yourself after a cleanup.
 
 ## Requirements
 
