@@ -22,7 +22,7 @@ How complete the audit is depends on what Copilot can show for each type of memo
 | Chat history details | A full list is not described | [Delete every chat the detail came from, or turn chat history off](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory#chat-history). Neither is immediate. |
 | Work insights | [Ask Copilot "What do you know about me"](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers), which gives a summary | Ask Copilot to forget a detail |
 | Custom instructions | [In settings, under Personalization](https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you) | Edit them or turn them off there |
-| Work profile, such as your role and team | Not described | Not described |
+| Profile information (this skill calls it work profile) | Not described. Microsoft [mentions it](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers) but doesn't say what it includes. | Not described. If your role or team is wrong, check your Microsoft 365 profile or ask IT. |
 
 Saved memories are the only type with a documented list you can check the audit against. For the rest, the audit is only as complete as what Copilot shows. The skill marks each type as reviewed, partially reviewed or not accessible.
 
