@@ -52,11 +52,21 @@ To check your saved memories yourself, go to **Settings and more (...)** > **Cha
 | `copilot-memory-auditor.zip` | The ZIP to upload to Copilot |
 | `copilot-memory-auditor/` | The same files, unpacked so you can read them |
 
-## Microsoft documentation
+## Microsoft documentation it aligns to
 
-- [Manage memory in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot)
-- [Personalize what Microsoft Copilot remembers](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers)
-- [Manage Copilot personalization and memory (for admins)](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory)
+The audit steps themselves are Adam Fowler's own approach. Microsoft doesn't publish or endorse them. These are the Microsoft pages behind the parts that depend on how Copilot works, checked in December 2026.
+
+| Part of the skill | Microsoft page | What the page says |
+| --- | --- | --- |
+| What it reviews: saved memories, custom instructions, chat history and work insights | [Personalize what Microsoft Copilot remembers](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers) | Describes these as separate types of personalization. Asking "What do you know about me" gives a summary. |
+| Checking and deleting saved memories | [Manage memory in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot) | Saved memories can be deleted one at a time in settings. Turning the feature off doesn't delete them. |
+| Treating each type of memory differently | [Manage Copilot personalization and memory](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory) (for admins) | Deleting a chat doesn't delete memories saved from it. Saved memories, chat history and custom instructions are kept and removed in different ways. |
+| The skill file, ZIP layout and who can use it | [Build skills for Microsoft 365 Copilot Chat](https://learn.microsoft.com/plugins/build-copilot-chat-skills) | Sets the `SKILL.md` format, the ZIP layout and the Premium requirement. |
+| Uploading the skill | [Create and edit skills with Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot) | A skill can be uploaded as a `SKILL.md` file or a ZIP. |
+
+The skill also looks at work profile details, such as your role and team, if Copilot can see them. The memory pages above mention profile information only in general terms.
+
+Microsoft can change these features and pages at any time. If something here doesn't match, go by Microsoft's current documentation.
 
 ## Licence
 
