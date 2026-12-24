@@ -12,10 +12,25 @@ A skill for Microsoft 365 Copilot that reviews what Copilot remembers about you 
 - Works through the recommendations one at a time and is instructed to ask before each change.
 - Tells you what it couldn't access or verify.
 
-## Limitations
+## What it can and can't check
 
-- Copilot can't always list or edit every type of memory, so the assessment may not be complete. Where it can't make a change, the skill points you to the setting so you can do it yourself.
-- Copilot may not be able to confirm that a memory was deleted or changed. Check **Manage saved memories** yourself after a cleanup.
+How complete the audit is depends on what Copilot can show for each type of memory. This is what Microsoft's documentation describes, checked in December 2026. "Not described" means the pages don't say, not that it's impossible.
+
+| Type | How you can view it | How you can change or remove it |
+| --- | --- | --- |
+| Saved memories | [A list in settings](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot) | Delete one or all in that list. Copilot can also update or remove memories when you ask. Editing the wording yourself is not described. |
+| Chat history details | A full list is not described | [Delete every chat the detail came from, or turn chat history off](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory#chat-history). Neither is immediate. |
+| Work insights | [Ask Copilot "What do you know about me"](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers), which gives a summary | Ask Copilot to forget a detail |
+| Custom instructions | [In settings, under Personalization](https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you) | Edit them or turn them off there |
+| Work profile, such as your role and team | Not described | Not described |
+
+Saved memories are the only type with a documented list you can check the audit against. For the rest, the audit is only as complete as what Copilot shows. The skill marks each type as reviewed, partially reviewed or not accessible.
+
+Copilot may not be able to confirm that a memory was deleted or changed, so check **Manage saved memories** yourself after a cleanup.
+
+### Copilot Cowork
+
+Built for and tested in Copilot Chat. Cowork has [its own memory](https://learn.microsoft.com/copilot/cowork/responsible-ai/copilot-cowork-application-card#key-features-and-capabilities) and [custom instructions](https://learn.microsoft.com/copilot/cowork/cowork-customize#custom-instructions-in-cowork), which this skill doesn't cover. It hasn't been tested there, and [Cowork usage may be charged](https://learn.microsoft.com/copilot/cowork/cowork-faq#how-is-cowork-billed).
 
 ## Requirements
 
@@ -67,8 +82,6 @@ The audit steps themselves are Adam Fowler's own approach. Microsoft doesn't pub
 | Treating each type of memory differently | [Manage Copilot personalization and memory](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory) (for admins) | Deleting a chat doesn't delete memories saved from it. Saved memories, chat history and custom instructions are kept and removed in different ways. |
 | The skill file, ZIP layout and who can use it | [Build skills for Microsoft 365 Copilot Chat](https://learn.microsoft.com/plugins/build-copilot-chat-skills) | Sets the `SKILL.md` format, the ZIP layout and the Premium requirement. |
 | Uploading the skill | [Create and edit skills with Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot) | A skill can be uploaded as a `SKILL.md` file or a ZIP. |
-
-The skill also looks at work profile details, such as your role and team, if Copilot can see them. The memory pages above mention profile information only in general terms.
 
 Microsoft can change these features and pages at any time. If something here doesn't match, go by Microsoft's current documentation.
 
