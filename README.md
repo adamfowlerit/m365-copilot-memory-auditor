@@ -53,3 +53,7 @@ To check your saved memories yourself, go to **Settings and more (...)** > **Cha
 - [Manage memory in Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot)
 - [Personalize what Microsoft Copilot remembers](https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers)
 - [Manage Copilot personalization and memory (for admins)](https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory)
+
+## Licence
+
+[MIT](LICENSE)
