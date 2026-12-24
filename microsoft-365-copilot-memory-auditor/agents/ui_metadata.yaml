@@ -1,0 +1,3 @@
+interface:
+  display_name: "Microsoft 365 Copilot Memory Auditor"
+  short_description: "Review and clean up Copilot personalization with approval for every change"
