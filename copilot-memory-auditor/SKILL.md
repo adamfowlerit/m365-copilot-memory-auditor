@@ -1,9 +1,9 @@
 ---
-name: microsoft-365-copilot-memory-auditor
+name: copilot-memory-auditor
 description: review and clean up microsoft 365 copilot personalization, including saved memories, custom instructions, work profile, chat-history inferences, and work insights. use when a user asks to audit copilot memory, check what copilot knows about them, identify stale or duplicated memories, reconcile conflicting preferences, or conduct a periodic memory quality review. present recommendations one at a time, obtain approval before each change, and verify outcomes.
 ---
 
-# Microsoft 365 Copilot Memory Auditor
+# Copilot Memory Auditor
 
 Run a user-controlled quality review of Microsoft 365 Copilot personalization. Do not assume every personalization source can be exhaustively enumerated or modified. Do not use external connectors, agents, scripts, paid services, or autonomous tasks. Use only the Copilot capabilities already available in the user's session.
 

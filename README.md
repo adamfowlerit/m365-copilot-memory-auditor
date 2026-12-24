@@ -1,4 +1,4 @@
-# Microsoft 365 Copilot Memory Auditor
+# Copilot Memory Auditor
 
 A skill for Microsoft 365 Copilot that reviews what Copilot remembers about you and helps you clean it up, one approved change at a time.
 
@@ -23,7 +23,7 @@ Skills in Copilot Chat [currently need Microsoft Copilot (Premium)](https://lear
 
 ## Install
 
-1. Download [microsoft-365-copilot-memory-auditor.zip](https://github.com/adamfowlerit/m365-copilot-memory-auditor/raw/main/microsoft-365-copilot-memory-auditor.zip). Don't unzip it.
+1. Download [copilot-memory-auditor.zip](https://github.com/adamfowlerit/m365-copilot-memory-auditor/raw/main/copilot-memory-auditor.zip). Don't unzip it.
 2. Open [Microsoft 365 Copilot](https://copilot.cloud.microsoft/chat) and select **Plugins**.
 3. Select **Add**, then **Upload**, and choose the ZIP.
 
@@ -31,7 +31,7 @@ If you don't see **Plugins**, Microsoft's [support page](https://support.microso
 
 Use the ZIP linked above, not GitHub's **Code > Download ZIP**. Copilot needs `SKILL.md` at the top level of the ZIP, and GitHub's download puts it inside folders.
 
-A skill is a set of instructions to Copilot, so read [SKILL.md](microsoft-365-copilot-memory-auditor/SKILL.md) before you install it.
+A skill is a set of instructions to Copilot, so read [SKILL.md](copilot-memory-auditor/SKILL.md) before you install it.
 
 ## Use
 
@@ -45,8 +45,8 @@ To check your saved memories yourself, go to **Settings and more (...)** > **Cha
 
 | Path | What it is |
 | --- | --- |
-| `microsoft-365-copilot-memory-auditor.zip` | The ZIP to upload to Copilot |
-| `microsoft-365-copilot-memory-auditor/` | The same files, unpacked so you can read them |
+| `copilot-memory-auditor.zip` | The ZIP to upload to Copilot |
+| `copilot-memory-auditor/` | The same files, unpacked so you can read them |
 
 ## Microsoft documentation
 
