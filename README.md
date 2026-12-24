@@ -21,7 +21,11 @@ A skill for Microsoft 365 Copilot that reviews what Copilot remembers about you 
 
 You need [Microsoft Copilot (Premium)](https://learn.microsoft.com/plugins/build-copilot-chat-skills). The skill has been tested there and works.
 
-Microsoft 365 Copilot (Basic) may let you upload the skill, but it couldn't load it when we tested.
+Microsoft 365 Copilot (Basic) may still let you add the skill, but it won't run. When we tried it, Copilot replied:
+
+> I couldn't load the copilot-memory-auditor skill directly, but I can review the memory information currently available to me.
+
+If you see that message, the review Copilot then offers is its own, not this skill.
 
 Microsoft also says skills aren't supported in tenants that use Microsoft Purview Information Barriers.
 
