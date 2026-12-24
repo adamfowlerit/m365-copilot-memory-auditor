@@ -19,7 +19,7 @@ A skill for Microsoft 365 Copilot that reviews what Copilot remembers about you 
 
 ## Requirements
 
-[Microsoft's documentation](https://learn.microsoft.com/plugins/build-copilot-chat-skills) says skills need Microsoft Copilot (Premium), but uploading this skill has also worked in Microsoft 365 Copilot (Basic). Availability may vary.
+[Microsoft's documentation](https://learn.microsoft.com/plugins/build-copilot-chat-skills) says skills need Microsoft Copilot (Premium). In a test on Microsoft 365 Copilot (Basic), the skill uploaded, but Copilot said it couldn't load it and offered a general memory review instead.
 
 Microsoft also says skills aren't supported in tenants that use Microsoft Purview Information Barriers.
 
